@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Team Management</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <section class="team-page">
+
+    <!-- TOP -->
+
+    <div class="team-top">
+
+      <h1>Team Members</h1>
+
+      <button id="openTeamModal">
+        + Add Member
+      </button>
+
+    </div>
+
+    <!-- TEAM GRID -->
+
+    <div class="team-grid" id="teamGrid"></div>
+
+    <!-- EMPTY -->
+
+    <div class="empty-team" id="emptyTeam">
+
+      <h2>No team members</h2>
+
+      <p>
+        Add your first team member.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+
+  <div class="modal" id="teamModal">
+
+    <div class="modal-content">
+
+      <h2>Add Team Member</h2>
+
+      <input
+        type="text"
+        id="memberName"
+        placeholder="Member name"
+      >
+
+      <input
+        type="email"
+        id="memberEmail"
+        placeholder="Member email"
+      >
+
+      <button id="saveMemberBtn">
+        Save Member
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="team.js"></script>
+
+</body>
+</html>

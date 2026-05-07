@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="signup-page">
+
+  <!-- BACKGROUND BLURS -->
+  <div class="background-blur blur-1"></div>
+  <div class="background-blur blur-2"></div>
+
+  <!-- LOGIN CARD -->
+  <div class="signup-container">
+
+    <!-- LOGO -->
+    <div class="signup-logo">
+      $
+    </div>
+
+    <!-- TITLE -->
+    <h1>Sign in to Team Task Manager</h1>
+
+    <p class="signup-subtitle">
+      Welcome back! Please sign in to continue
+    </p>
+
+    <!-- GOOGLE BUTTON -->
+    <button class="google-btn">
+
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
+        alt="Google"
+      >
+
+      Continue with Google
+
+    </button>
+
+    <!-- DIVIDER -->
+    <div class="divider">
+      <span>or</span>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <form id="loginForm">
+
+      <div class="input-group">
+
+        <label>Email address</label>
+
+        <input
+          type="email"
+          placeholder="Enter your email address"
+          required
+        >
+
+      </div>
+
+      <!-- LOGIN BUTTON -->
+      <button type="submit" class="continue-btn">
+        Continue →
+      </button>
+
+    </form>
+
+    <!-- FOOTER -->
+    <div class="signin-link">
+      Don’t have an account?
+      <a href="signup.html">Sign up</a>
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // =========================
+    // LOGIN FORM
+    // =========================
+
+    const loginForm =
+      document.getElementById("loginForm");
+
+    loginForm.addEventListener("submit", (e) => {
+
+      e.preventDefault();
+
+      alert("Login successful!");
+
+    });
+
+  </script>
+
+</body>
+</html>

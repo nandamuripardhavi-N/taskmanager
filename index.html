@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TaskFlow</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Background Blur -->
+  <div class="bg-blur bg-blur-1"></div>
+  <div class="bg-blur bg-blur-2"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <div class="logo">
+      <div class="logo-icon">✓</div>
+      <span>TaskFlow</span>
+    </div>
+
+   <nav class="nav-links">
+
+  <a href="tasks.html">Dashboard</a>
+
+  <a href="projects.html">Projects</a>
+
+   <a href="team.html">Team</a>
+
+  <a href="features.html">Features</a>
+
+  <a href="pricing.html">Pricing</a>
+
+</nav>
+
+    <div class="nav-buttons">
+      <a href="#" class="login-btn">Log in</a>
+      <a href="signup.html" class="primary-btn">Get Started</a>
+    </div>
+
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+
+    <div class="badge">
+      <span class="badge-dot"></span>
+      Now available in public beta
+    </div>
+
+    <h1 id="hero-title">
+      Manage team tasks with
+      <span class="gradient-text">absolute precision.</span>
+    </h1>
+
+    <p>
+      A dense, high-performance task manager designed for teams that move fast.
+      Stop clicking through endless menus and start shipping.
+    </p>
+
+    <div class="hero-buttons">
+
+  <a href="signup.html" class="primary-btn large-btn">
+    Start for free →
+  </a>
+
+  <a href="demo.html" class="secondary-btn large-btn">
+    Watch Demo
+  </a>
+
+</div>
+
+<!-- HERO PREVIEW BELOW BUTTONS -->
+
+<div class="hero-preview">
+
+  <div class="preview-window">
+
+    <div class="preview-top">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+    <div class="preview-layout">
+
+      <div class="preview-sidebar">
+
+        <div class="preview-nav active"></div>
+        <div class="preview-nav"></div>
+        <div class="preview-nav"></div>
+        <div class="preview-nav"></div>
+
+      </div>
+
+      <div class="preview-main">
+ <div class="preview-header">
+
+  <div>
+    <h3>Team Dashboard</h3>
+    <p>Track projects and manage tasks efficiently.</p>
+  </div>
+
+  <a href="tasks.html" class="dashboard-btn">
+  + New Task
+</a>
+
+</div>
+
+<div class="preview-grid">
+
+  <div class="dashboard-card">
+
+    <h4>Tasks Done</h4>
+    <h2>128</h2>
+
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+
+  </div>
+
+  <div class="dashboard-card">
+
+    <h4>In Progress</h4>
+    <h2>24</h2>
+
+    <div class="progress-bar">
+      <div class="progress-fill progress-blue"></div>
+    </div>
+
+  </div>
+
+  <div class="dashboard-card">
+
+    <h4>Team Members</h4>
+    <h2>12</h2>
+
+    <div class="avatars">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </div>
+
+  </div>
+
+</div>
+
+<div class="preview-tasks">
+
+  <div class="task-item-preview">
+
+    <div>
+      <h4>Landing Page Design</h4>
+      <p>Due today</p>
+    </div>
+
+    <span class="status completed">
+      Completed
+    </span>
+
+  </div>
+
+  <div class="task-item-preview">
+
+    <div>
+      <h4>Mobile App UI</h4>
+      <p>2 team members assigned</p>
+    </div>
+
+    <span class="status progress">
+      In Progress
+    </span>
+
+  </div>
+
+  <div class="task-item-preview">
+
+    <div>
+      <h4>Marketing Campaign</h4>
+      <p>Starts tomorrow</p>
+    </div>
+
+    <span class="status pending">
+      Pending
+    </span>
+
+  </div>
+
+</div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+
+    <div class="stat-card">
+      <h2 class="counter" data-target="120">0</h2>
+      <p>Teams onboarded</p>
+    </div>
+
+    <div class="stat-card">
+      <h2 class="counter" data-target="98">0</h2>
+      <p>Productivity increase</p>
+    </div>
+
+    <div class="stat-card">
+      <h2 class="counter" data-target="24">0</h2>
+      <p>Countries using TaskFlow</p>
+    </div>
+
+  </section>
+  <!-- =========================
+     FEATURES SECTION
+========================= -->
+
+<section class="features-section">
+
+  <div class="feature-line"></div>
+
+  <div class="features-grid">
+
+    <!-- FEATURE 1 -->
+    <div class="feature-card">
+
+      <div class="feature-icon">
+        ⚡
+      </div>
+
+      <h3>Built for Speed</h3>
+
+      <p>
+        Instant navigation, keyboard shortcuts,
+        and zero-latency updates. It just flies.
+      </p>
+
+    </div>
+
+    <!-- FEATURE 2 -->
+    <div class="feature-card">
+
+      <div class="feature-icon">
+        ⬜
+      </div>
+
+      <h3>Information Dense</h3>
+
+      <p>
+        See everything you need at a glance.
+        We don't hide data behind extra clicks.
+      </p>
+
+    </div>
+
+    <!-- FEATURE 3 -->
+    <div class="feature-card">
+
+      <div class="feature-icon">
+        👥
+      </div>
+
+      <h3>Team Native</h3>
+
+      <p>
+        Built around collaboration. Assign tasks,
+        track progress, and ship together.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+  <h2>Loved by modern teams</h2>
+
+  <div class="testimonial-grid">
+
+    <div class="testimonial-card">
+      <p>
+        “TaskFlow completely changed how our team manages projects.
+        Everything feels faster and cleaner.”
+      </p>
+
+      <div class="user">
+        <h4>Sarah Johnson</h4>
+        <span>Product Designer</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <p>
+        “The UI is beautiful and the workflow is incredibly smooth.
+        We use it every single day.”
+      </p>
+
+      <div class="user">
+        <h4>Michael Lee</h4>
+        <span>Startup Founder</span>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <p>
+        “Simple, powerful, and insanely fast.
+        Exactly what our company needed.”
+      </p>
+
+      <div class="user">
+        <h4>Emily Davis</h4>
+        <span>Team Manager</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<!-- FAQ -->
+
+<section class="faq-section">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Is TaskFlow free?
+      </button>
+
+      <div class="faq-answer">
+        Yes. TaskFlow offers a free plan for small teams.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Can I collaborate with my team?
+      </button>
+
+      <div class="faq-answer">
+        Absolutely. You can assign tasks, track progress,
+        and manage projects together.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Does TaskFlow support mobile?
+      </button>
+
+      <div class="faq-answer">
+        Yes. TaskFlow works beautifully on desktop,
+        tablet, and mobile devices.
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CTA SECTION -->
+
+<section class="cta-section">
+
+  <div class="cta-box">
+
+    <h2>
+      Ready to boost your team's productivity?
+    </h2>
+
+    <p>
+      Join thousands of teams already using TaskFlow
+      to manage projects faster and smarter.
+    </p>
+
+    <div class="cta-buttons">
+
+      <a href="signup.html" class="primary-btn large-btn">
+        Start Free
+      </a>
+
+      <a href="demo.html" class="secondary-btn large-btn">
+        View Demo
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer class="footer">
+
+  <div class="footer-content">
+
+    <div class="footer-logo">
+
+      <div class="logo-icon">✓</div>
+
+      <span>TaskFlow</span>
+
+    </div>
+
+    <div class="footer-links">
+
+      <a href="features.html">Features</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+
+    </div>
+
+  </div>
+
+  <p class="footer-copy">
+    © 2026 TaskFlow Inc. All rights reserved.
+  </p>
+
+</footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Create Account</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="signup-page">
+
+  <div class="signup-container">
+
+    <div class="signup-logo">$</div>
+
+    <h1>Create your account</h1>
+
+    <p class="signup-subtitle">
+      Welcome! Please fill in the details to get started.
+    </p>
+
+    <button class="google-btn">
+
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg"
+        alt="Google"
+      >
+
+      Continue with Google
+
+    </button>
+
+    <div class="divider">
+      <span>or</span>
+    </div>
+
+    <form id="signupForm">
+
+      <div class="input-group">
+
+        <label>Email address</label>
+
+        <input
+          type="email"
+          placeholder="Enter your email address"
+          required
+        >
+
+      </div>
+
+      <div class="input-group">
+
+        <label>Password</label>
+
+        <div class="password-box">
+
+          <input
+            type="password"
+            id="password"
+            placeholder="Create a password"
+            required
+          >
+
+          <span id="togglePassword">👁</span>
+
+        </div>
+
+      </div>
+
+      <button type="submit" class="continue-btn">
+        Continue →
+      </button>
+
+    </form>
+
+    <div class="signin-link">
+      Already have an account?
+      <a href="login.html">Sign in</a>
+    </div>
+
+    <div class="development-mode">
+      Development mode
+    </div>
+
+  </div>
+
+
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // =========================
+    // SHOW / HIDE PASSWORD
+    // =========================
+
+    const togglePassword =
+      document.getElementById("togglePassword");
+
+    const password =
+      document.getElementById("password");
+
+    togglePassword.addEventListener("click", () => {
+
+      if(password.type === "password"){
+
+        password.type = "text";
+        togglePassword.textContent = "🙈";
+
+      } else {
+
+        password.type = "password";
+        togglePassword.textContent = "👁";
+      }
+    });
+
+    // =========================
+    // FORM SUBMIT
+    // =========================
+
+    const signupForm =
+      document.getElementById("signupForm");
+
+    signupForm.addEventListener("submit", (e) => {
+
+      e.preventDefault();
+
+      alert("Account created successfully!");
+    });
+
+  </script>
+
+</body>
+</html>

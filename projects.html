@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Projects</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <section class="projects-page">
+
+    <!-- TOP -->
+
+    <div class="projects-top">
+
+      <div>
+
+        <h1>Projects</h1>
+
+        <p class="projects-subtitle">
+          Manage teams, deadlines, and project progress.
+        </p>
+
+      </div>
+
+      <button id="openProjectModal">
+        + New Project
+      </button>
+
+    </div>
+
+    <!-- PROJECT GRID -->
+
+    <div
+      class="projects-grid"
+      id="projectsGrid"
+    ></div>
+
+    <!-- EMPTY STATE -->
+
+    <div
+      class="empty-projects"
+      id="emptyProjects"
+    >
+
+      <h2>No projects yet</h2>
+
+      <p>
+        Create your first project to organize
+        tasks and teams efficiently.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+
+  <div
+    class="modal"
+    id="projectModal"
+  >
+
+    <div class="modal-content">
+
+      <h2>Create Project</h2>
+
+      <!-- PROJECT NAME -->
+
+      <input
+        type="text"
+        id="projectName"
+        placeholder="Project name"
+      >
+
+      <!-- TEAM NAME -->
+
+      <input
+        type="text"
+        id="projectTeam"
+        placeholder="Team name"
+      >
+
+      <!-- DEADLINE -->
+
+      <input
+        type="date"
+        id="projectDeadline"
+      >
+
+      <!-- STATUS -->
+
+      <select id="projectStatus">
+
+        <option value="Planning">
+          Planning
+        </option>
+
+        <option value="In Progress">
+          In Progress
+        </option>
+
+        <option value="Completed">
+          Completed
+        </option>
+
+      </select>
+
+      <!-- DESCRIPTION -->
+
+      <textarea
+        id="projectDescription"
+        placeholder="Project description"
+      ></textarea>
+
+      <!-- BUTTON -->
+
+      <button id="saveProjectBtn">
+        Save Project
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="projects.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Project Details</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <section class="dashboard-page">
+
+    <!-- TOP -->
+
+    <div class="dashboard-top">
+
+      <h1 id="projectTitle">
+        Project
+      </h1>
+
+      <button id="openTaskModal">
+        + Add Task
+      </button>
+
+    </div>
+
+    <!-- TASK LIST -->
+
+    <div id="projectTaskList"></div>
+
+    <!-- EMPTY -->
+
+    <div class="empty-state" id="emptyTasks">
+
+      <h2>No tasks yet</h2>
+
+      <p>
+        Create your first project task.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- MODAL -->
+
+  <div class="modal" id="taskModal">
+
+    <div class="modal-content">
+
+      <h2>Create Task</h2>
+
+      <input
+        type="text"
+        id="taskTitleInput"
+        placeholder="Task title"
+      >
+
+      <input
+        type="date"
+        id="taskDateInput"
+      >
+
+      <select id="taskPriorityInput">
+
+        <option value="Low">
+          Low Priority
+        </option>
+
+        <option value="Medium">
+          Medium Priority
+        </option>
+
+        <option value="High">
+          High Priority
+        </option>
+
+      </select>
+
+      <button id="saveTaskButton">
+        Save Task
+      </button>
+
+    </div>
+
+  </div>
+
+  <script src="project-details.js"></script>
+
+</body>
+</html>
